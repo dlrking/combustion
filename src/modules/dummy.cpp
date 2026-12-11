@@ -30,7 +30,7 @@ public:
         
         try {
             LOG_INF("Iniciando simulación dummy...");
-            LOG_INF("Mensaje recibido: ") << config.parameters["mensaje"].get<std::string>();
+            LOG_INF("Mensaje recibido: " + config.parameters["mensaje"].get<std::string>());
             
             result.success = true;
             result.data["status"] = "OK";

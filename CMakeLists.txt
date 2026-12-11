@@ -23,6 +23,8 @@ set(CORE_SRCS
 # Archivos fuente de los módulos
 set(MODULE_SRCS
     src/modules/dummy.cpp
+    src/fuel/fuel_db.cpp
+    src/gasifier/gasifier_0d.cpp
 )
 
 # Ejecutable principal

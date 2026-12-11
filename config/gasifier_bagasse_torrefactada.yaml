@@ -1,0 +1,17 @@
+# Caso B: bagasa cruda (48% humedad) + torrefaccion como pretratamiento
+combustible:
+  nombre: bagasse
+  flujo_kg_h: 10.0
+
+operacion:
+  er: 0.30
+  usooxigeno: false
+
+modelo:
+  conversion_char: 0.90      # char torrefacto mas reactivo
+  perdida_calor_frac: 0.05
+
+pretratamiento:
+  metodo: torrefaccion
+  parametros:
+    severidad: 0.6           # 0..1 (suave->fuerte); ~280 C, 30 min
