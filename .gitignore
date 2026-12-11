@@ -1,0 +1,32 @@
+# Build directories
+build/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Binaries and objects
+*.o
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+combustion
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output and logs (opcional, puedes quitar output/ si quieres trackear resultados)
+output/*.json
+output/*.csv
+logs/
+
+# Conda environment (nunca subir el env)
+env.yml
