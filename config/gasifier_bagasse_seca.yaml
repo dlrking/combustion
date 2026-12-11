@@ -1,0 +1,17 @@
+# Caso A: bagasa SECADA a 20% (sol de patio / pre-secado industrial)
+combustible:
+  nombre: bagasse
+  flujo_kg_h: 10.0
+  humedad_override: 0.20
+
+operacion:
+  er: 0.30
+  usooxigeno: false
+  precalentamiento_aire_c: 25.0
+
+modelo:
+  conversion_char: 0.85
+  perdida_calor_frac: 0.05
+
+pretratamiento:
+  metodo: ninguno   # ya aplicado via humedad_override

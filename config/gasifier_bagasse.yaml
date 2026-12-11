@@ -1,0 +1,27 @@
+# ============================================================================
+# gasifier_bagasse.yaml — Caso base: bagasa humeda (como sale del molino),
+# downdraft air-blown, ER = 0.28. Objetivo: obtener T_salida y CGE de partida.
+# ============================================================================
+
+combustible:
+  nombre: bagasse            # de FuelDatabase (humedad 48%)
+  flujo_kg_h: 10.0           # ~ para un Stirling de 1 kW electrico sobra;
+                             # escalar luego desde el modulo termico
+  humedad_override: null     # null = usar valor de la DB
+
+operacion:
+  er: 0.28                   # equivalence ratio (0.2-0.4 tipico downdraft)
+  usooxigeno: false          # true => O2-blown (gas de mayor poder calorifico)
+  precalentamiento_aire_c: 25.0
+  humedad_aire_kg_kg: 0.0    # humedad absoluta adicional del aire
+
+modelo:
+  t_secado_c: 150.0
+  t_piroisis_c: 500.0
+  conversion_char: 0.85      # fraccion del char que reacciona en reduccion
+  perdida_calor_frac: 0.05   # perdidas globales del lecho al ambiente
+  carbono_en_ceniza_frac: 0.03
+
+pretratamiento:
+  metodo: ninguno            # ninguno | secado | torrefaccion | peletizacion | lavado
+  parametros: {}

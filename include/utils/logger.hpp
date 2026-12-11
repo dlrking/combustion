@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
 #include <sstream>
+#include <iostream>
 
 // INSTRUCCIÓN: Ajusta esta ruta a la ubicación real de tu escriba.h
 // Por ahora, usamos un fallback si no se encuentra, para que compile el esqueleto.
